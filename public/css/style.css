@@ -1,0 +1,158 @@
+/* ================= THIẾT LẬP CHUNG ================= */
+body {
+    font-family: 'Jost', sans-serif;
+    color: #111;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    letter-spacing: 0.5px;
+}
+
+.bg-black {
+    background-color: #000000 !important;
+}
+
+.object-fit-cover {
+    object-fit: cover;
+}
+
+.tracking-wider { letter-spacing: 1.5px; }
+.tracking-widest { letter-spacing: 3px; }
+.announcement-bar { font-size: 12px; letter-spacing: 0.5px; }
+
+/* ================= HEADER STYLE ================= */
+.brand-logo { font-size: 28px !important; }
+.target-menu-btn:focus, .target-menu-btn:active { box-shadow: none !important; outline: none !important; }
+.main-top-nav a { font-size: 13px; font-weight: 400; opacity: 0.85; transition: opacity 0.2s ease; }
+.main-top-nav a:hover { opacity: 1; }
+.header-cart-badge { background-color: #f7d060 !important; color: #000 !important; width: 18px; height: 18px; font-size: 10px !important; padding: 0 !important; }
+.menu-links .nav-link { font-size: 12px; letter-spacing: 0.5px; color: #555555 !important; transition: color 0.2s ease; }
+.menu-links .nav-link:hover { color: #000000 !important; }
+.dynamic-sub-menu.collapsing { transition: height 0.35s ease-in-out; }
+
+/* ================= HERO SLIDER & MŨI TÊN CHUẨN ================= */
+.hero-img { height: 80vh; object-fit: cover; }
+.slider-sub-title { font-size: 14px; font-weight: 500; letter-spacing: 1.5px; }
+.slider-main-title { font-weight: 700; letter-spacing: -1px; }
+
+.custom-slider-arrow {
+    width: 46px;
+    height: 46px;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border-radius: 50% !important;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 1 !important; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    box-shadow: 0px 3px 12px rgba(0,0,0,0.12);
+    transition: all 0.25s ease;
+}
+.custom-slider-arrow:hover { background-color: #000000 !important; color: #ffffff !important; }
+.left-arrow { left: 24px; }
+.right-arrow { right: 24px; }
+
+@media (max-width: 768px) {
+    .hero-text-box { width: 100%; padding: 0 15px; left: 50% !important; transform: translate(-50%, -50%) !important; }
+    .hero-img { height: 60vh; }
+    .slider-main-title { font-size: 2.3rem !important; }
+    .custom-slider-arrow { width: 36px; height: 36px; font-size: 14px; }
+    .left-arrow { left: 10px; }
+    .right-arrow { right: 10px; }
+}
+
+/* ================= NÚT BẤM & SẢN PHẨM HOVER ================= */
+.btn-light { background-color: #fff; color: #000; transition: all 0.3s ease; }
+.btn-light:hover { background-color: #000; color: #fff; border-color: #000 !important; }
+.product-card img { transition: transform 0.4s ease; }
+.product-card:hover img { transform: scale(1.02); }
+.product-card a { text-decoration: none; color: inherit; }
+
+/* ================= FROM OUR CUSTOMERS STYLES (ĐÃ CẬP NHẬT) ================= */
+.testimonial-box {
+    position: relative;
+    padding-top: 20px;
+}
+
+/* Icon ngoặc kép to nằm trên cùng bên trái đoạn văn */
+.testimonial-quote-icon {
+    font-size: 4rem;
+    font-family: serif;
+    color: #cccccc;
+    line-height: 1;
+    display: block;
+    margin-bottom: -15px;
+}
+
+.testimonial-text {
+    font-size: 14px !important;
+    line-height: 1.6;
+    color: #666666 !important;
+}
+
+/* Định dạng kích thước ảnh đại diện avatar tròn */
+.customer-avatar {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border: 1px solid #eeeeee;
+}
+
+/* Các dấu chấm chuyển slide dưới đáy */
+.dot-indicator {
+    width: 8px;
+    height: 8px;
+    background-color: #e0e0e0;
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.dot-indicator.active {
+    background-color: #111111; /* Dấu chấm active màu đen đậm */
+}
+
+/* ================= FOOTER ================= */
+.foot-links-list a:hover { color: #000000 !important; text-decoration: underline !important; }
+.social-footer-links a { transition: opacity 0.2s ease; }
+.social-footer-links a:hover { opacity: 0.7; }
+.blog-card{
+    position: relative;
+}
+
+.blog-content{
+    width: 90%;
+    margin: -60px auto 0;
+    position: relative;
+    z-index: 2;
+}
+
+.blog-content h5{
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.blog-content p{
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.blog-line{
+    width: 50px;
+    border: 1px solid #999;
+    opacity: 1;
+    margin: 25px 0;
+}
+
+.blog-meta{
+    display: flex;
+    gap: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
